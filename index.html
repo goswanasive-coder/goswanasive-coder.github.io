@@ -3,84 +3,88 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio | goswanasive-coder</title>
+  <title>goswanasive-coder | Portfolio</title>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-    body { background-color: #0f172a; color: #f8fafc; line-height: 1.6; }
-    
-    /* Header / Hero */
-    header { text-align: center; padding: 70px 20px 50px; background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%); border-bottom: 1px solid #1e293b; }
-    header h1 { font-size: 2.5rem; margin-bottom: 10px; color: #38bdf8; }
-    header p { font-size: 1.1rem; color: #94a3b8; max-width: 600px; margin: 0 auto 20px; }
-    .github-btn { display: inline-block; background: #38bdf8; color: #0f172a; padding: 10px 22px; border-radius: 6px; text-decoration: none; font-weight: bold; }
-    .github-btn:hover { background: #7dd3fc; }
-
-    /* Projects Section */
-    .container { max-width: 1050px; margin: 50px auto; padding: 0 20px; }
-    h2 { font-size: 1.8rem; margin-bottom: 25px; color: #f1f5f9; border-left: 4px solid #38bdf8; padding-left: 12px; }
-    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
-
-    /* Project Cards */
-    .project-card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 25px; display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.2s, border-color 0.2s; }
-    .project-card:hover { transform: translateY(-4px); border-color: #38bdf8; }
-    .project-card h3 { font-size: 1.3rem; margin-bottom: 10px; color: #f8fafc; }
-    .project-card p { color: #cbd5e1; font-size: 0.95rem; margin-bottom: 20px; }
-    .project-links { display: flex; gap: 15px; }
-    .project-links a { color: #38bdf8; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
-    .project-links a:hover { text-decoration: underline; }
-
-    footer { text-align: center; padding: 30px; color: #64748b; font-size: 0.9rem; border-top: 1px solid #1e293b; margin-top: 60px; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: #0f172a; color: #f8fafc; line-height: 1.6; }
+    header { text-align: center; padding: 65px 20px 45px; background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%); border-bottom: 1px solid #1e293b; }
+    header h1 { font-size: 2.4rem; color: #38bdf8; margin-bottom: 10px; }
+    header p { color: #94a3b8; max-width: 580px; margin: 0 auto 20px; }
+    .btn { display: inline-block; background: #38bdf8; color: #0f172a; padding: 10px 22px; border-radius: 6px; text-decoration: none; font-weight: 700; }
+    .wrap { max-width: 1040px; margin: 45px auto; padding: 0 20px; }
+    h2 { font-size: 1.7rem; margin-bottom: 24px; border-left: 4px solid #38bdf8; padding-left: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; }
+    .card h3 { font-size: 1.25rem; margin-bottom: 10px; }
+    .card p { color: #cbd5e1; font-size: 0.95rem; margin-bottom: 18px; }
+    .links { display: flex; gap: 16px; }
+    .links a { color: #38bdf8; text-decoration: none; font-weight: 600; }
+    .links a:hover { text-decoration: underline; }
+    footer { text-align: center; padding: 28px; color: #64748b; font-size: 0.9rem; border-top: 1px solid #1e293b; margin-top: 55px; }
   </style>
 </head>
 <body>
 
   <header>
     <h1>Welcome to My Portfolio</h1>
-    <p>Web Developer building responsive applications with HTML, CSS, and JavaScript.</p>
-    <a href="https://github.com" target="_blank" class="github-btn">View GitHub Profile</a>
+    <p>Building responsive web apps with HTML, CSS, and JavaScript.</p>
+    <a id="gh-profile" href="#" target="_blank" class="btn">GitHub Profile</a>
   </header>
 
-  <main class="container">
-    <h2>Featured Projects</h2>
-    <div class="projects-grid">
+  <main class="wrap">
+    <h2>Projects</h2>
+    <div class="grid">
 
-      <div class="project-card">
+      <!-- Card 1 -->
+      <div class="card">
         <div>
-          <h3>Personal Portfolio Website</h3>
-          <p>My responsive dark-mode portfolio built from scratch with HTML and CSS and hosted on GitHub Pages.</p>
+          <h3>Portfolio Site</h3>
+          <p>Dark-mode personal developer portfolio hosted via GitHub Pages.</p>
         </div>
-        <div class="project-links">
-          <a href="https://github.com" target="_blank">Source Code →</a>
+        <div class="links">
+          <a data-repo="goswanasive-coder.github.io" href="#" target="_blank">Code →</a>
         </div>
       </div>
 
-      <div class="project-card">
+      <!-- Card 2 -->
+      <div class="card">
         <div>
           <h3>Budget & Expense Tracker</h3>
-          <p>An interactive personal finance app built with HTML, CSS, and JavaScript featuring live balance calculations and browser storage.</p>
+          <p>Personal finance tool with live balance updates and local storage.</p>
         </div>
-                <div class="project-links">
+        <div class="links">
           <a href="/budget-tracker/" target="_blank">Live Demo →</a>
-          <a href="https://goswanasive-coder.github.com" target="_blank">Source Code →</a>
+          <a data-repo="budget-tracker" href="#" target="_blank">Code →</a>
         </div>
+      </div>
 
-
-      <div class="project-card">
+      <!-- Card 3 -->
+      <div class="card">
         <div>
-          <h3>SG Tech & Home (E-Commerce)</h3>
-          <p>A responsive online store built from scratch with HTML, CSS, and JavaScript featuring product listings, category filters, and interactive shopping cart & checkout functionality.</p>
+          <h3>SG Tech & Home</h3>
+          <p>Appliance and tech storefront with category filters, cart drawer, and checkout flow.</p>
         </div>
-                       <div class="project-links">
-          <a href="https://SG-Tech-and-Home/" target="_blank">Live Demo →</a>
-          <a href="https://SG-Tech-and-Home/" target="_blank">Source Code →</a>
+        <div class="links">
+          <a href="/SG-Tech-and-Home/" target="_blank">Live Demo →</a>
+          <a data-repo="SG-Tech-and-Home" href="#" target="_blank">Code →</a>
         </div>
+      </div>
 
     </div>
   </main>
 
   <footer>
-    <p>© 2026 goswanasive-coder. Hosted on GitHub Pages.</p>
+    <p>© 2026 goswanasive-coder</p>
   </footer>
+
+  <script>
+    const user = 'goswanasive-coder';
+    const base = 'https://' + 'github.com' + user;
+    document.getElementById('gh-profile').href = base;
+    document.querySelectorAll('[data-repo]').forEach(link => {
+      link.href = base + '/' + link.dataset.repo;
+    });
+  </script>
 
 </body>
 </html>
